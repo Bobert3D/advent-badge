@@ -1,0 +1,6 @@
+"Reference","Qty","Value","DNP","Exclude from BOM","Exclude from Board","Footprint","Datasheet"
+"AE1","1","NFC_Antenna_25x48mm","","Excluded from BOM","","NFC:NFC_Antenna_25x48mm (1)",""
+"C1","1","220nF","","","","Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder","~"
+"D1","1","LED","","","","LED_SMD:LED_0603_1608Metric_Pad1.05x0.95mm_HandSolder","~"
+"R1","1","47","","","","PCM_Resistor_SMD_AKL:R_0603_1608Metric_Pad0.98x0.95mm","~"
+"U1","1","NT3H2111W0FT1X","","","","NT3H2111W0FT1X:SOIC8-6.0","https://s3.amazonaws.com/snapeda/datasheet/NT3H2111W0FT1X_NXP_USA.pdf"
